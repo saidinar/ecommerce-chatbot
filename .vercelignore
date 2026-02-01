@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+.next/
+out/
+dist/
+.DS_Store
+*.pem
+.vercel
+.git
+.gitignore
+docs/
+README.md
+DESIGN_RATIONALE.md
+PRODUCTION_PLAN.md
